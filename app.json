@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "expo-firebase-auth",
+    "slug": "expo-firebase-auth",
+    "scheme": "expofirebaseauth",
+    "owner": "danilo951",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.expofirebaseauth"
+    },
+    "android": {
+      "package": "com.example.expofirebaseauth",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "extra": {},
+    "plugins": ["expo-web-browser"]
+  }
+}

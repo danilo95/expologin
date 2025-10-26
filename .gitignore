@@ -1,0 +1,100 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+dist/
+build/
+android/
+ios/
+
+# Metro / React Native cache
+.expo/
+.expo-shared/
+.expo-dev/
+.expo-go/
+.expo-packager/
+.expo-settings/
+.expo-meta/
+.expo-internal/
+.expo-web/
+.expo-tmp/
+.expo-cli-cache/
+.expo-cli-dev-cache/
+.expo-cli-local-cache/
+.expo-cli-packager-cache/
+.expo-cli-platform-cache/
+.expo-cli-prebuilt-cache/
+.expo-cli-asset-cache/
+.expo-cli-ios-simulators-cache/
+.expo-cli-android-emulators-cache/
+.expo-cli-debugger-cache/
+.expo-cli-packager-logs/
+.expo-cli-cli-cache/
+.expo-cli-server-cache/
+.expo-cli-server-debug-cache/
+.expo-cli-simulator-cache/
+.expo-cli-node-modules-cache/
+.expo-cli-pods-cache/
+
+# macOS
+.DS_Store
+
+# Android / Gradle
+*.apk
+*.ap_
+*.aab
+.gradle/
+local.properties
+*.iml
+
+# iOS / Xcode
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata/
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+DerivedData/
+Pods/
+Carthage/
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Firebase / env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.swm
+
+# Misc
+*.tmp
+*.temp
+*.bak
+*.orig
